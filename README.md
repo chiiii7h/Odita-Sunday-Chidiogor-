@@ -22,18 +22,19 @@
   </header>
   <section id="about">
     <h2>About Me</h2>
-    <p>Write a short introduction about yourself here.</p>
+    <p>I’m a passionate and driven computer science student with a growing portfolio of accomplishments in software development and coding. My journey into tech started with curiosity, but quickly evolved into a strong dedication to building real-world solutions through code.
+</p>
   </section>
   <section id="projects">
     <h2>Projects</h2>
     <div class="project-list">
       <div class="project-item">
-        <h3>Project Title 1</h3>
-        <p>Short project description.</p>
+        <h3>Flowcharts and Algorithms</h3>
+        <p>Designed logical process models to solve real-world problems, blending both theoretical and practical skills.</p>
       </div>
       <div class="project-item">
-        <h3>Project Title 2</h3>
-        <p>Short project description.</p>
+        <h3>Factorial and Multiplication Table Generators</h3>
+        <p>Built foundational programs that compute mathematical results using loops and conditionals.</p>
       </div>
       <!-- Add more projects as needed -->
     </div>
