@@ -17,7 +17,7 @@
     </ul>
   </nav>
   <header>
-    <h1>Your Name</h1>
+    <h1>Odita-Sunday Chidiogor</h1>
     <p>Welcome to my portfolio website!</p>
   </header>
   <section id="about">
